@@ -1,0 +1,91 @@
+{
+  "injected": {
+    "n_sessions": 12330,
+    "base_conversion": 0.15474452554744525,
+    "n_targets": 29,
+    "volumes": {
+      "333": {
+        "top1": {
+          "rate_drop": 0.38666666666666666,
+          "z_score": 0.6216666666666667,
+          "lost_orders": 0.3466666666666667
+        },
+        "top1_by_share": {
+          "small (2-10%)": {
+            "rate_drop": 0.4809384164222874,
+            "z_score": 0.4281524926686217,
+            "lost_orders": 0.11436950146627566
+          },
+          "large (10%+)": {
+            "rate_drop": 0.2625482625482625,
+            "z_score": 0.8764478764478765,
+            "lost_orders": 0.6525096525096525
+          }
+        },
+        "overall_drop_significant": 0.33666666666666667
+      },
+      "3333": {
+        "top1": {
+          "rate_drop": 0.4533333333333333,
+          "z_score": 0.9866666666666667,
+          "lost_orders": 0.6083333333333333
+        },
+        "top1_by_share": {
+          "small (2-10%)": {
+            "rate_drop": 0.5380281690140845,
+            "z_score": 0.9774647887323944,
+            "lost_orders": 0.4197183098591549
+          },
+          "large (10%+)": {
+            "rate_drop": 0.3306122448979592,
+            "z_score": 1.0,
+            "lost_orders": 0.8816326530612245
+          }
+        },
+        "overall_drop_significant": 0.6016666666666667
+      },
+      "33333": {
+        "top1": {
+          "rate_drop": 0.665,
+          "z_score": 1.0,
+          "lost_orders": 0.775
+        },
+        "top1_by_share": {
+          "small (2-10%)": {
+            "rate_drop": 0.8706896551724138,
+            "z_score": 1.0,
+            "lost_orders": 0.6810344827586207
+          },
+          "large (10%+)": {
+            "rate_drop": 0.38095238095238093,
+            "z_score": 1.0,
+            "lost_orders": 0.9047619047619048
+          }
+        },
+        "overall_drop_significant": 0.9333333333333333
+      }
+    }
+  },
+  "mix_shift": {
+    "shifted_segment": "TrafficType=13",
+    "segment_share_A": 0.059854014598540145,
+    "segment_conversion": 0.058265582655826556,
+    "volumes": {
+      "333": {
+        "mean_total_change_pts": -0.5438295438295438,
+        "median_mix_share_of_drop": 0.5653883086233791,
+        "rate_drop_false_lead": 0.99
+      },
+      "3333": {
+        "mean_total_change_pts": -0.5578915034360579,
+        "median_mix_share_of_drop": 0.9528537245825247,
+        "rate_drop_false_lead": 0.955
+      },
+      "33333": {
+        "mean_total_change_pts": -0.549783354976407,
+        "median_mix_share_of_drop": 1.0013840287742688,
+        "rate_drop_false_lead": 0.8166666666666667
+      }
+    }
+  }
+}
